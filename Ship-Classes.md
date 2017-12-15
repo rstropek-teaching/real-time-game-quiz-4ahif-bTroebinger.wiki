@@ -1,9 +1,3 @@
-Overview
-
-Both players have a 15x15 game field. On this field, at the start of the game, they will place their ships on it. Placement of the ships is only vertical or horizontal allowed. The ships can be on neighbouring fields. The ship types are the following.
-
-Ship types:
-
 Number		Ship		Length
 
 1 			carrier			5
